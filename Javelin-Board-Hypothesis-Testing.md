@@ -1,1 +1,1 @@
-## Javelin Board/Hypothesis Testing Wiki page
+# Javelin Board/Hypothesis Testing Wiki page
