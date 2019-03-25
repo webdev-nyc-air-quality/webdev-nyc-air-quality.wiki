@@ -23,7 +23,8 @@ A tool that gives them a preview of the air quality around them and which also
 Reminded them of the precautions they need to take.
 
 3. Guardian of minor who has asthma
-* Picture![Guardian of minor who was asthms](https://cdn.momscleanairforce.org/wp-content/uploads/mother_child_asthma.jpg)
+* Picture
+![Guardian of minor who was asthms](https://cdn.momscleanairforce.org/wp-content/uploads/mother_child_asthma.jpg)
 * Name: Nancy
 * Job: Housewife
 * Income: None
