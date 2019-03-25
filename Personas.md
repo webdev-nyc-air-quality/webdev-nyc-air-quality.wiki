@@ -33,4 +33,7 @@ She was a pharmacy assistant, but Jack was unable to go to daycare school becaus
 Take care asthmatic children requires the parents to be knowledgeable about asthma and all the potential factor may be related to the symptom.
 She is not so sure where to send Jack to school after a few years, she has no clue how to look out for it.
 
+4. Bus commuter who has asthma
+5. An elderly person who has asthma
+
 
