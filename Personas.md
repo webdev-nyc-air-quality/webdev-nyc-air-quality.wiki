@@ -19,8 +19,8 @@ Loves jogging, but gets bored of using the same location
 * Residence: Manhattan
 * Story: Jackie works for Lenox hill hospital
 Jackie has been taking care of many asthmatic patients for decades
-She recently noticed a hike among her patients coming from the Bronx and some parts of Queens 
-Air pollution is one of the asthma attack causes. Jackie wishes her patients have an 
+He recently noticed a hike among his patients coming from the Bronx and some parts of Queens 
+Air pollution is one of the asthma attack causes. Jackie wishes his patients have an 
 A tool that gives them a preview of the air quality around them and which also 
 Reminded them of the precautions they need to take.
 
