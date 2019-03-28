@@ -12,6 +12,8 @@ Loves jogging, but gets bored of using the same location
 
 2. NYC hospital coordinator who interacts with asthma patients
 * Name: Jackie
+* Picture
+![Image of a health professional](http://heroicstories.org/wp-content/uploads/2015/04/amazing-doctor.jpg)
 * Job: Respiratory therapist
 * Income: 72K
 * Residence: Manhattan
