@@ -24,6 +24,7 @@
 1. Run `git status`
     * One file should be changed: `amplify/team-provider-info.json`
     * Run `git commit -am "Add personal Amplify env"`
+    * Push to your fork, make a PR
 1. Run `amplify push`
     * This step should take 3 min to execute
 1. To switch between the team and personal env run
