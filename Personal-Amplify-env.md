@@ -14,7 +14,7 @@
     * Type username from the CSV file
     * Type access id from the CSV file
     * Type secret access key from the CSV file
-    * Type profile name, I recommend using your username, webdev-<name>-admin
+    * Type profile name, I recommend using your username, webdev-ian-admin
 1. Run `amplify env add`
     * Type n, to not use an existing env
     * Type env<name>, ex. envian, as name for new envA
