@@ -1,4 +1,4 @@
-1. On the AWS website, Navigate to IAM  to create a user, webdev-<name>-admin, ex. webdev-ian-admin
+1. On the AWS website, Navigate to IAM  to create a user, `webdev-<name>-admin`, ex. webdev-ian-admin
     * Check "Programmatic access"
     * Click "Next: permissions"
     * Click "Attach existing policies directly"
@@ -14,12 +14,12 @@
     * Type username from the CSV file
     * Type access id from the CSV file
     * Type secret access key from the CSV file
-    * Type profile name, I recommend using your username, webdev-ian-admin
+    * Type profile name, I recommend using your username, `webdev-<name>-admin`
 1. Run `amplify env add`
     * Type n, to not use an existing env
-    * Type env<name>, ex. envian, as name for new envA
+    * Type `env<name>`, ex. envian, as name for new env
     * Press enter to use a AWS profile
-    * Select webdev-<name>-admin as profile
+    * Select `webdev-<name>-admin` as profile
       * This step should take 30 sec to execute
 1. Run `git status`
     * One file should be changed: `amplify/team-provider-info.json`
