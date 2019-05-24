@@ -10,7 +10,7 @@
 * [Version-3][version-3] - date: 2019-05-23 
     * Ian: 10 stories
     * Jin: 10 stories
-    * Taj: 7 stories
+    * Taj: 10 stories
 
 
 [version-1]: https://docs.google.com/document/d/1-FJghMs1Pc9WW7RIvrNkKjlQ_GfPB2kLemzCqbm4u_0/edit?usp=sharing
