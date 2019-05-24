@@ -15,4 +15,4 @@
 
 [version-1]: https://docs.google.com/document/d/1-FJghMs1Pc9WW7RIvrNkKjlQ_GfPB2kLemzCqbm4u_0/edit?usp=sharing
 [version-2]: https://docs.google.com/document/d/1SekYbxyAE9O_E_MwOrtjsRMHIIIg4kMlfyrgS4Lzy10/edit?usp=sharing
-[version-3]: https://docs.google.com/document/d/15mC9KUvj_DDNhu7liElQtnnCr4HIEjnFPJiNx6IvQus/edit?usp=sharing
+[version-3]: https://docs.google.com/document/d/1jrPZpim5_1asYtIQ8ZRs3zCR6i8svAyLnxJ397OX_pM/edit?usp=sharing
